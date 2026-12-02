@@ -6,6 +6,7 @@ Onay Alan Firmalar
 Yeni Nesil Ödeme Kaydedici Cihaz Onayı Alan Firma ve Cihaz Listesi
 YENI NESIL ÖKC
 YENI NESIL POMPA ÖKC
+TMC
 Tümü
 EFT-POS Özellikli
 Basit / Bilgisayar Bağlantılı
@@ -688,6 +689,27 @@ E DATA Elek. San. ve Tic. A.Ş.
 PROPAY
 PYK-9000
 BCL
+Detay
+Tümü
+EFT-POS Özellikli
+Basit / Bilgisayar Bağlantılı
+Üretici Firma
+Marka
+Model
+ÖKC Türü
+Model Kodu
+Detay
+Üretici Firma
+Marka
+Model
+ÖKC Türü
+Model Kodu
+Detay
+Üretici Firma
+Marka
+Model
+ÖKC Türü
+Model Kodu
 Detay
 Yardımcı Dokümanlar
 YN Pompa ÖKC Onayı Alan Firmalar
