@@ -67,6 +67,15 @@ Mevzuat ve Teknik Mimari
 SSS
 Duyurular
 Duyurular
+08.12.2026
+Güvenli Mobil Ödeme ve Elektronik Belge Yönetim Sistemi (GMÖEBYS) kapsamında aşağıda belirtilen dokümanlar güncellenmiştir:
+·         GMÖEBYS Teknik Kılavuzu v1.3
+·         EK-1 GMÖEBYS Test ve Doğrulama Adımları Tablosu v1.2
+·         İşletici Kuruluş Sistemi Fonksiyonel Test Süreçleri v1.1
+Güncel dokümanların da yer aldığı GMÖEBYS Paketi,
+“GMÖEBYS Uygulamasının Teknik Mimarisi, Mevzuat Düzenlemeleri ve Kılavuz”
+başlığı altında yayımlanmıştır.
+Güncel GMÖEBYS Paketine Ulaşmak İçin Tıklayınız...
 07.12.2026
 e-Döviz ve Kıymetli Maden Alım Satım Belgesi Paketi güncellenmiştir. Güncel Pakete ulaşmak için
 tıklayınız.
