@@ -6,7 +6,7 @@ Onay Süresi Biten Cihazlar
 Sık Sorulan Sorular
 İletişim
 Yeni Nesil Ödeme Kaydedici Cihaz Onayı Alan Firma ve Cihaz Listesi
-Bu sayfada, mevzuat kapsamında onaylanan ve model onayı hâlen geçerli olan Yeni Nesil Ödeme Kaydedici Cihaz firma ve modelleri yer almaktadır.
+Bu sayfada, mevzuat kapsamında onaylanan ve model onayı hâlen geçerli olan firma ve modelleri yer almaktadır.
 Aşağıdaki listede, üç yıllık onay süresi devam eden ve onayı uzatılan firma ve modeller gösterilmektedir.
 Onayı sona eren veya onayı Bakanlık tarafından iptal edilen firma ve modellere ulaşmak için
 tıklayınız.
@@ -37,7 +37,7 @@ TOKEN
 T1 Pro
 EFT-POS Özellikli
 AY
--
+08.05.2029
 -
 Detay
 E DATA Elek. San. ve Tic. A.Ş.
@@ -45,7 +45,7 @@ PROPAY
 P1000 ECR
 EFT-POS Özellikli
 BCM
--
+03.05.2028
 -
 Detay
 HUGİN Yazılım Teknolojileri A.Ş.
@@ -53,7 +53,7 @@ HUGİN
 V10
 EFT-POS Özellikli
 FV
--
+18.05.2029
 -
 Detay
 HUGİN Yazılım Teknolojileri A.Ş.
@@ -61,7 +61,7 @@ HUGIN
 T300
 EFT-POS Özellikli
 FT
--
+12.11.2027
 -
 Detay
 HUGİN Yazılım Teknolojileri A.Ş.
@@ -69,16 +69,7 @@ HUGIN
 S1
 EFT-POS Özellikli
 FU
--
--
-Detay
-PAVO Finansal Teknoloji
-Çözümleri A.Ş.
-INGENICO
-İDE280
-EFT-POS Özellikli
-JI
--
+06.10.2028
 -
 Detay
 MİKROSARAY Mikrobilgisayar Pazarlama
@@ -87,7 +78,7 @@ MİKROSARAY
 inpos m530
 EFT-POS Özellikli
 SD
--
+15.03.2028
 -
 Detay
 WORLDLİNE POS Teknoloji Çözüm ve Servisleri A.Ş.
@@ -95,7 +86,7 @@ Ingenico ECR
 İDE280
 EFT-POS Özellikli
 2B
--
+11.06.2028
 -
 Detay
 WORLDLİNE POS Teknoloji Çözüm ve Servisleri A.Ş.
@@ -103,7 +94,7 @@ Ingenico
 MOVE5000F
 EFT-POS Özellikli
 2C
--
+21.08.2028
 -
 Detay
 WORLDLİNE POS Teknoloji Çözüm ve Servisleri A.Ş.
@@ -111,7 +102,7 @@ PAX
 A910SF
 EFT-POS Özellikli
 2D
--
+24.02.2028
 -
 Detay
 PANAROMA Bil. Tek. San. ve Tic. A.Ş.
@@ -119,7 +110,7 @@ VERİFONE
 VX680 ECR
 EFT-POS Özellikli
 3G
--
+06.10.2029
 -
 Detay
 PANAROMA Bil. Tek. San. ve Tic. A.Ş.
@@ -127,7 +118,7 @@ VERİFONE
 V660p-A ECR
 EFT-POS Özellikli
 3H
--
+30.09.2029
 -
 Detay
 ENPOS Bilişim San. ve Tic. A.Ş.
@@ -135,7 +126,7 @@ N-POS
 YN-200
 Basit Bilgisayar Bağlantılı
 PC
--
+31.07.2027
 -
 Detay
 ENPOS Bilişim San. ve Tic. A.Ş.
@@ -143,7 +134,7 @@ N-POS
 YN-100
 Basit Bilgisayar Bağlantılı
 PD
--
+15.02.2028
 -
 Detay
 ENPOS Bilişim San. ve Tic. A.Ş.
@@ -151,7 +142,7 @@ N-POS
 YN-101
 Basit Bilgisayar Bağlantılı
 PE
--
+15.02.2028
 -
 Detay
 ENPOS Bilişim San. ve Tic. A.Ş.
@@ -159,7 +150,7 @@ N-POS
 YN500
 Basit Bilgisayar Bağlantılı
 PF
--
+23.06.2029
 -
 Detay
 NCR Bilişim Sistemleri Ltd. Şti.
@@ -167,7 +158,7 @@ NCR
 E10
 Basit Bilgisayar Bağlantılı
 TU
--
+04.09.2027
 -
 Detay
 NCR Bilişim Sistemleri Ltd. Şti.
@@ -175,7 +166,7 @@ NCR
 E10-7197
 Basit Bilgisayar Bağlantılı
 TV
--
+10.03.2028
 -
 Detay
 NCR Bilişim Sistemleri Ltd. Şti.
@@ -183,7 +174,7 @@ NCR
 E10-7199
 Basit Bilgisayar Bağlantılı
 TY
--
+05.05.2029
 -
 Detay
 NCR Bilişim Sistemleri Ltd. Şti.
@@ -191,7 +182,7 @@ NCR
 ENC-2020
 Basit Bilgisayar Bağlantılı
 TZ
--
+01.02.2027
 -
 Detay
 TOSHIBA Global Commerce Solutions Turkey Teknoloji A.Ş.
@@ -199,7 +190,7 @@ TOSHIBA
 6145-1TF
 Basit Bilgisayar Bağlantılı
 YAC
--
+16.06.2027
 -
 Detay
 PAYGO Finansal Teknoloji Hizmetleri A.Ş.
@@ -207,7 +198,7 @@ PAYGO
 SP630PRO ECR
 EFT-POS Özellikli
 5B
--
+18.01.2030
 -
 Detay
 PAYGO Finansal Teknoloji Hizmetleri A.Ş.
@@ -215,7 +206,7 @@ PAYGO
 N950S ECR
 EFT-POS Özellikli
 5C
--
+18.05.2029
 -
 Detay
 PAYERA Finansal Teknoloji Çözümleri A.Ş.
@@ -223,7 +214,7 @@ PAYERA
 P10
 EFT-POS Özellikli
 6A
--
+05.08.2029
 -
 Detay
 Üretici Firma
@@ -247,7 +238,7 @@ TOKEN
 T1 Pro
 EFT-POS Özellikli
 AY
--
+08.05.2029
 -
 Detay
 E DATA Elek. San. ve Tic. A.Ş.
@@ -255,7 +246,7 @@ PROPAY
 P1000 ECR
 EFT-POS Özellikli
 BCM
--
+03.05.2028
 -
 Detay
 HUGİN Yazılım Teknolojileri A.Ş.
@@ -263,7 +254,7 @@ HUGİN
 V10
 EFT-POS Özellikli
 FV
--
+18.05.2029
 -
 Detay
 HUGİN Yazılım Teknolojileri A.Ş.
@@ -271,7 +262,7 @@ HUGIN
 T300
 EFT-POS Özellikli
 FT
--
+12.11.2027
 -
 Detay
 HUGİN Yazılım Teknolojileri A.Ş.
@@ -279,16 +270,7 @@ HUGIN
 S1
 EFT-POS Özellikli
 FU
--
--
-Detay
-PAVO Finansal Teknoloji
-Çözümleri A.Ş.
-INGENICO
-İDE280
-EFT-POS Özellikli
-JI
--
+06.10.2028
 -
 Detay
 MİKROSARAY Mikrobilgisayar Pazarlama
@@ -297,7 +279,7 @@ MİKROSARAY
 inpos m530
 EFT-POS Özellikli
 SD
--
+15.03.2028
 -
 Detay
 WORLDLİNE POS Teknoloji Çözüm ve Servisleri A.Ş.
@@ -305,7 +287,7 @@ Ingenico ECR
 İDE280
 EFT-POS Özellikli
 2B
--
+11.06.2028
 -
 Detay
 WORLDLİNE POS Teknoloji Çözüm ve Servisleri A.Ş.
@@ -313,7 +295,7 @@ Ingenico
 MOVE5000F
 EFT-POS Özellikli
 2C
--
+21.08.2028
 -
 Detay
 WORLDLİNE POS Teknoloji Çözüm ve Servisleri A.Ş.
@@ -321,7 +303,7 @@ PAX
 A910SF
 EFT-POS Özellikli
 2D
--
+24.02.2028
 -
 Detay
 PANAROMA Bil. Tek. San. ve Tic. A.Ş.
@@ -329,7 +311,7 @@ VERİFONE
 VX680 ECR
 EFT-POS Özellikli
 3G
--
+06.10.2029
 -
 Detay
 PANAROMA Bil. Tek. San. ve Tic. A.Ş.
@@ -337,7 +319,7 @@ VERİFONE
 V660p-A ECR
 EFT-POS Özellikli
 3H
--
+30.09.2029
 -
 Detay
 PAYGO Finansal Teknoloji Hizmetleri A.Ş.
@@ -345,7 +327,7 @@ PAYGO
 SP630PRO ECR
 EFT-POS Özellikli
 5B
--
+18.01.2030
 -
 Detay
 PAYGO Finansal Teknoloji Hizmetleri A.Ş.
@@ -353,7 +335,7 @@ PAYGO
 N950S ECR
 EFT-POS Özellikli
 5C
--
+18.05.2029
 -
 Detay
 PAYERA Finansal Teknoloji Çözümleri A.Ş.
@@ -361,7 +343,7 @@ PAYERA
 P10
 EFT-POS Özellikli
 6A
--
+05.08.2029
 -
 Detay
 Üretici Firma
@@ -377,7 +359,7 @@ N-POS
 YN-200
 Basit Bilgisayar Bağlantılı
 PC
--
+31.07.2027
 -
 Detay
 ENPOS Bilişim San. ve Tic. A.Ş.
@@ -385,7 +367,7 @@ N-POS
 YN-100
 Basit Bilgisayar Bağlantılı
 PD
--
+15.02.2028
 -
 Detay
 ENPOS Bilişim San. ve Tic. A.Ş.
@@ -393,7 +375,7 @@ N-POS
 YN-101
 Basit Bilgisayar Bağlantılı
 PE
--
+15.02.2028
 -
 Detay
 ENPOS Bilişim San. ve Tic. A.Ş.
@@ -401,7 +383,7 @@ N-POS
 YN500
 Basit Bilgisayar Bağlantılı
 PF
--
+23.06.2029
 -
 Detay
 NCR Bilişim Sistemleri Ltd. Şti.
@@ -409,7 +391,7 @@ NCR
 E10
 Basit Bilgisayar Bağlantılı
 TU
--
+04.09.2027
 -
 Detay
 NCR Bilişim Sistemleri Ltd. Şti.
@@ -417,7 +399,7 @@ NCR
 E10-7197
 Basit Bilgisayar Bağlantılı
 TV
--
+10.03.2028
 -
 Detay
 NCR Bilişim Sistemleri Ltd. Şti.
@@ -425,7 +407,7 @@ NCR
 E10-7199
 Basit Bilgisayar Bağlantılı
 TY
--
+05.05.2029
 -
 Detay
 NCR Bilişim Sistemleri Ltd. Şti.
@@ -433,7 +415,7 @@ NCR
 ENC-2020
 Basit Bilgisayar Bağlantılı
 TZ
--
+01.02.2027
 -
 Detay
 TOSHIBA Global Commerce Solutions Turkey Teknoloji A.Ş.
@@ -441,7 +423,7 @@ TOSHIBA
 6145-1TF
 Basit Bilgisayar Bağlantılı
 YAC
--
+16.06.2027
 -
 Detay
 Üretici Firma
@@ -495,6 +477,16 @@ Seyir Mobil Yaz. Elek. Otomasyon Sis. San. ve Tic. A.Ş
 Detay
 Pars Taksi AynaTipi
 Pars Ar ge Bil. Tek. Elek. Müh. ve Dan. Hiz. San. ve Tic. Ltd. Şti
+ÖDEAL Ödeme Kuruluşu A.Ş
+PAX
+A910S
+e-Belge Düzenleyen
+T4B
+Seyir TX20P
+Seyir Mobil Yaz. Elek. Otomasyon Sis. San. ve Tic. A.Ş.
+Detay
+Pars Taksi AynaTipi
+Pars Ar ge Bil. Tek. Elek. Müh. ve Dan. Hiz. San. ve Tic. Ltd. Şti.
 Üretici Firma
 Marka
 Model
@@ -506,21 +498,21 @@ TOKEN Finansal Teknolojiler A.Ş.
 BEKO
 1000TR
 AU
--
+21.07.2028
 -
 Detay
 TURPAK Elektromanyetik Yakıt İkmal Sis. Tic. A.Ş.
 TURPAK
 VISION
 DK
--
+21.07.2028
 -
 Detay
 MEPSAN Petrol Cihazları San. Tic. A.Ş.
 MEPSAN
 PCR 172
 IF
--
+27.08.2028
 -
 Detay
 E DATA Elek. San. ve Tic. A.Ş.
