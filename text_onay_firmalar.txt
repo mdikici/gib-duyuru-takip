@@ -29,7 +29,7 @@ BEKO
 X30 TR
 EFT-POS Özellikli
 AV
--
+13.12.2029
 -
 Detay
 TOKEN Finansal Teknolojiler A.Ş.
@@ -230,7 +230,7 @@ BEKO
 X30 TR
 EFT-POS Özellikli
 AV
--
+13.12.2029
 -
 Detay
 TOKEN Finansal Teknolojiler A.Ş.
