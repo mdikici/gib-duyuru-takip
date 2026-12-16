@@ -21,6 +21,7 @@ Marka
 Model
 ÖKC Türü
 Model Kodu
+TSM Kodu
 Onay Bitiş Tarihi
 PCI Bitiş Tarihi
 Detay
@@ -222,6 +223,7 @@ Marka
 Model
 ÖKC Türü
 Model Kodu
+TSM Kodu
 Onay Bitiş Tarihi
 PCI Bitiş Tarihi
 Detay
@@ -351,6 +353,7 @@ Marka
 Model
 ÖKC Türü
 Model Kodu
+TSM Kodu
 Onay Bitiş Tarihi
 PCI Bitiş Tarihi
 Detay
@@ -431,6 +434,9 @@ Marka
 Model
 TMC Türü
 Model Kodu
+MYS Kodu
+Onay Bitiş Tarihi
+PCI Bitiş Tarihi
 Taksimetre Marka ve Model
 Taksimetre Firması
 Detay
@@ -439,6 +445,8 @@ T1 Pro
 T1 Pro
 Fiş Düzenleyen
 T1A
+-
+-
 Alberen M12
 Alberen Elektronik San.Tic. A.Ş.
 Detay
@@ -452,6 +460,8 @@ inPOS
 X5
 Fiş Düzenleyen
 T2A
+-
+-
 Alberen M24
 Alberen Elektronik San.Tic. A.Ş.
 Detay
@@ -462,6 +472,8 @@ HUGIN
 V10
 Fiş Düzenleyen
 T3A
+-
+-
 Alberen M24
 Alberen Elektronik San.Tic. A.Ş.
 Detay
@@ -472,6 +484,8 @@ Urovo
 i5300L
 e-Belge Düzenleyen
 T4A
+-
+-
 Seyir TX20P
 Seyir Mobil Yaz. Elek. Otomasyon Sis. San. ve Tic. A.Ş
 Detay
@@ -482,6 +496,8 @@ PAX
 A910S
 e-Belge Düzenleyen
 T4B
+-
+-
 Seyir TX20P
 Seyir Mobil Yaz. Elek. Otomasyon Sis. San. ve Tic. A.Ş.
 Detay
@@ -491,6 +507,7 @@ Pars Ar ge Bil. Tek. Elek. Müh. ve Dan. Hiz. San. ve Tic. Ltd. Şti.
 Marka
 Model
 Model Kodu
+TSM Kodu
 Onay Bitiş Tarihi
 PCI Bitiş Tarihi
 Detay
@@ -522,12 +539,6 @@ BCL
 -
 -
 Detay
-Yardımcı Dokümanlar
-YN Pompa ÖKC Onayı Alan Firmalar
-Yemek Kartı POS Cihazlarının Haricen Kullanılmasına İzin Verilen Firmalar
-YN ÖKC Onayı Alan Firmalar
-Yetkili Ödeme Kaydedici Cihaz Firma İletişim Listesi
-Yeni Nesil ÖKC TSM'lerinin Firma Kodlarına Ait Liste
 Yardım ve Kaynaklar
 Mevzuat
 Sık Sorulan Sorular
