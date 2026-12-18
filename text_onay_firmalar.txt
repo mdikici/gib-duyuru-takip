@@ -503,6 +503,12 @@ Taksimatik TM1
 Taksimatik Abdullah Beyaz Hüseyin Beyaz Kol. Şti.
 Quatro Q1
 Quatro Bilişim Teknolojileri San.Tic.Ltd. Şti.
+Seyir TX20P
+Seyir Mobil Yaz. Elek. Otomasyon Sis. San. ve Tic. A.Ş.
+Alberen M24
+Alberen Elektronik San.Tic. A.Ş.
+Pars Taksi Ayna Tipi
+Pars Ar ge Bil. Tek. Elek. Müh. ve Dan. Hiz. San. ve Tic. Ltd. Şti.
 MİKROSARAY Mikrobilgisayar Pazarlama
 ve Tic. A.Ş.
 inPOS
@@ -517,6 +523,14 @@ Alberen Elektronik San.Tic. A.Ş.
 Detay
 Seyir TX20P
 Seyir Mobil Yaz. Elek. Otomasyon Sis. San. ve Tic. A.Ş
+Quatro Q1
+Quatro Bilişim Teknolojileri San.Tic.Ltd. Şti.
+Streamax TP2
+Mobilbil Endüstri Teknolojileri Ltd.Şti.
+Taksimatik TM1
+Taksimatik Abdullah Beyaz Hüseyin Beyaz Kol. Şti.
+Alberen M12
+Alberen Elektronik San.Tic. A.Ş.
 HUGİN Yazılım Teknolojileri A.Ş.
 HUGIN
 V10
@@ -568,6 +582,7 @@ TOKEN Finansal Teknolojiler A.Ş.
 BEKO
 1000TR
 AU
+A001
 21.07.2028
 -
 Detay
@@ -575,6 +590,7 @@ TURPAK Elektromanyetik Yakıt İkmal Sis. Tic. A.Ş.
 TURPAK
 VISION
 DK
+D001
 21.07.2028
 -
 Detay
@@ -582,6 +598,7 @@ MEPSAN Petrol Cihazları San. Tic. A.Ş.
 MEPSAN
 PCR 172
 IF
+I001
 27.08.2028
 -
 Detay
@@ -589,6 +606,7 @@ E DATA Elek. San. ve Tic. A.Ş.
 PROPAY
 PYK-9000
 BCL
+B001
 -
 -
 Detay
