@@ -543,7 +543,13 @@ Alberen M24
 Alberen Elektronik San.Tic. A.Ş.
 Detay
 Seyir TX20P
-Seyir Mobil Yaz. Elek. Otomasyon Sis. San. ve Tic. A.Ş
+Seyir Mobil Yaz. Elek. Otomasyon Sis. San. ve Tic. A.Ş.
+Alberen M12
+Alberen Elektronik San.Tic. A.Ş.
+Taksimatik TM1
+Taksimatik Abdullah Beyaz Hüseyin Beyaz Kol. Şti.
+Pars Taksi AynaTipi
+Pars Ar Ge Bil. Tek. Elek. Müh. ve Dan. Hiz. San. ve Tic. Ltd. Şti.
 ÖDEAL Ödeme Kuruluşu A.Ş
 Urovo
 i5300L
@@ -557,6 +563,18 @@ Seyir Mobil Yaz. Elek. Otomasyon Sis. San. ve Tic. A.Ş
 Detay
 Pars Taksi AynaTipi
 Pars Ar ge Bil. Tek. Elek. Müh. ve Dan. Hiz. San. ve Tic. Ltd. Şti
+Taksimatik TM1
+Taksimatik Abdullah Beyaz Hüseyin Beyaz Kol. Şti.
+Alberen M12
+Alberen Elektronik San.Tic. A.Ş.
+Alberen M24
+Alberen Elektronik San.Tic. A.Ş.
+Streamax TP2
+Mobilbil Endüstri Teknolojileri Ltd.Şti.
+Quatro Q1
+Quatro Bilişim Teknolojileri San.Tic.Ltd. Şti.
+Taxiteq TX8
+Taxiteq Bilgi Tek. San. Tic. Ltd. Şti.
 ÖDEAL Ödeme Kuruluşu A.Ş
 PAX
 A910S
@@ -570,6 +588,18 @@ Seyir Mobil Yaz. Elek. Otomasyon Sis. San. ve Tic. A.Ş.
 Detay
 Pars Taksi AynaTipi
 Pars Ar ge Bil. Tek. Elek. Müh. ve Dan. Hiz. San. ve Tic. Ltd. Şti.
+Taksimatik TM1
+Taksimatik Abdullah Beyaz Hüseyin Beyaz Kol. Şti.
+Alberen M12
+Alberen Elektronik San.Tic. A.Ş.
+Alberen M24
+Alberen Elektronik San.Tic. A.Ş.
+Streamax TP2
+Mobilbil Endüstri Teknolojileri Ltd.Şti.
+Quatro Q1
+Quatro Bilişim Teknolojileri San.Tic.Ltd. Şti.
+Taxiteq TX8
+Taxiteq Bilgi Tek. San. Tic. Ltd. Şti.
 Üretici Firma
 Marka
 Model

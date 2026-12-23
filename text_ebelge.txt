@@ -67,6 +67,19 @@ Mevzuat ve Teknik Mimari
 SSS
 Duyurular
 Duyurular
+23.12.2026
+e-Fatura Paketi güncellenmiştir. Güncel Pakete ulaşmak için
+tıklayınız.
+e-Arşiv Fatura Paketi güncellenmiştir. Güncel Pakete ulaşmak için
+tıklayınız.
+UBL-TR (Kod Listeleri) Kılavuzu Güncellenmiştir. Güncel Kılavuza ulaşmak için
+tıklayınız.
+UBL-TR 1.2.1 Paketi Güncellenmiştir. Güncel Pakete ulaşmak için
+tıklayınız.
+Güncellemeler
+28.12.2026
+tarihi itibari ile devreye alınacaktır.
+Duyurulur.
 10.12.2026
 593 Sıra No.lu Vergi Usul Kanunu Genel Tebliğinin 5 inci maddesinin birinci fıkrası kapsamında hazırlanan "Gelir İdaresi Başkanlığı Yeni Nesil Ödeme Kaydedici Cihazlardan e-Belge Düzenlenmesine İlişkin Başvuru, Uygulama Usul ve Esasları Teknik Kılavuzu"
 https://ynokc.gib.gov.tr/
