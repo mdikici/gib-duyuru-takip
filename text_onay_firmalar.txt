@@ -494,7 +494,7 @@ T1 Pro
 Fiş Düzenleyen
 T1A
 A001
--
+08.12.2029
 -
 Alberen M12
 Alberen Elektronik San.Tic. A.Ş.
@@ -516,7 +516,7 @@ X5
 Fiş Düzenleyen
 T2A
 S001
--
+08.12.2029
 -
 Alberen M24
 Alberen Elektronik San.Tic. A.Ş.
@@ -537,7 +537,7 @@ V10
 Fiş Düzenleyen
 T3A
 F001
--
+08.12.2029
 -
 Alberen M24
 Alberen Elektronik San.Tic. A.Ş.
@@ -550,7 +550,7 @@ i5300L
 e-Belge Düzenleyen
 T4A
 C001
--
+08.12.2029
 -
 Seyir TX20P
 Seyir Mobil Yaz. Elek. Otomasyon Sis. San. ve Tic. A.Ş
@@ -563,7 +563,7 @@ A910S
 e-Belge Düzenleyen
 T4B
 C001
--
+08.12.2029
 -
 Seyir TX20P
 Seyir Mobil Yaz. Elek. Otomasyon Sis. San. ve Tic. A.Ş.
