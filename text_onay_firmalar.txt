@@ -89,6 +89,16 @@ S001
 15.03.2028
 -
 Detay
+MİKROSARAY Mikrobilgisayar Pazarlama
+ve Tic. A.Ş.
+İnPOS
+X5
+EFT-POS Özellikli
+SE
+S001
+24.12.2029
+-
+Detay
 WORLDLİNE POS Teknoloji Çözüm ve Servisleri A.Ş.
 Ingenico ECR
 İDE280
@@ -313,6 +323,16 @@ EFT-POS Özellikli
 SD
 S001
 15.03.2028
+-
+Detay
+MİKROSARAY Mikrobilgisayar Pazarlama
+ve Tic. A.Ş.
+İnPOS
+X5
+EFT-POS Özellikli
+SE
+S001
+24.12.2029
 -
 Detay
 WORLDLİNE POS Teknoloji Çözüm ve Servisleri A.Ş.
