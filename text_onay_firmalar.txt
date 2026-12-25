@@ -489,7 +489,7 @@ Taksimetre Marka ve Model
 Taksimetre Firması
 Detay
 TOKEN Finansal Teknolojiler A.Ş.
-T1 Pro
+Token
 T1 Pro
 Fiş Düzenleyen
 T1A
