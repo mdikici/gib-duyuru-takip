@@ -11,6 +11,13 @@ from datetime import datetime, timezone, timedelta
 
 # ============ İZLENECEK URL'LER ============
 URL_LISTESI = [
+   {
+        "isim": "Siber Güvenlik Başkanlığı (Güncel)",
+        "url":  "https://siberguvenlik.gov.tr/guvenlik-bildirimleri",
+        "hash_file": "hash_SGB_guncel.txt",
+        "text_file": "text_SGB_guncel.txt",
+        "notified_file": "notified_SGB_guncel.txt",
+    },
     {
         "isim": "GİB Duyuru Arşivi (Güncel)",
         "url":  "https://www.gib.gov.tr/duyuru-arsivi/guncel",
